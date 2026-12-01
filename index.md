@@ -142,7 +142,7 @@ For Milestone 2, our team will focus on developing the core functionality of Man
 
 ### Final Project: Milestone 3
 
-Will be added in the future.
+For Milestone 3, our team will focus on completing the remaining functionality and improving the overall quality of Manoa Maintenance. This includes finishing maintenance report submission, developing administrative features, improving testing, fixing outstanding issues, and preparing the application for its final release.
 
 ## Example Enhancements
 

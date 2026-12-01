@@ -49,7 +49,7 @@ Introduces Manoa Maintenance, explains how students can report maintenance probl
 
 **Landing Page**
 
-![Landing Page Mockup](LANDING.png)
+![Landing Page](landingupdated.png)
 
 ### Sign In and Sign Up
 
@@ -59,7 +59,7 @@ Once logged in, students will be directed to their personalized dashboard.
 
 **Sign In and Sign Up**
 
-![Landing Page Mockup](SIGNIN.png)
+![Sign In Page](signinupdated.png)
 
 ### User Dashboard Page
 
@@ -71,7 +71,7 @@ The dashboard allows students to conveniently track issues they are interested i
 
 **User Dashboard Mockup**
 
-![Dashboard Page Mockup](DASHBOARD.png)
+![Dashboard Page](dashboardupdated.png)
 
 ### Browse Page
 
@@ -83,7 +83,7 @@ This helps students determine whether a problem has already been reported instea
 
 **Browse Page Mockup**
 
-![BROWSE Page Mockup](BROWSE.png)
+![BROWSE Page](browseupdated.png)
 
 ### Submit a Report Page
 
@@ -100,7 +100,7 @@ After submission, the report will appear on the Browse Page and the user's dashb
 
 **Submit a Report Mockup**
 
-![Submit Page Mockup](SUMBIT.png)
+![Submit Page](submitreportupdated.png)
 
 ### Report Details Page
 
@@ -112,7 +112,7 @@ Students can favorite reports they want to follow and mark issues as fixed when 
 
 **Report Details Mockup**
 
-![Report Details Page Mockup](DETAILS.png)
+![Report Details Page](viewreportupdated.png)
 
 ### Admin Page
 

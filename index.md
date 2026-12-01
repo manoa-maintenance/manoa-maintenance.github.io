@@ -60,6 +60,7 @@ Once logged in, students will be directed to their personalized dashboard.
 **Sign In and Sign Up**
 
 ![Sign In Page](signinupdated.png)
+![Sign Up Page](signupupdated.png)
 
 ### User Dashboard Page
 

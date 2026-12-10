@@ -109,13 +109,13 @@ The page also includes a comment section where students can add and view comment
 
 The Admin Page allows authorized administrators to manage maintenance reports submitted by students.
 
-Administrators can update report statuses to reflect the progress of repairs and also delete spam or inappropriate reports.
+Administrators can update report statuses to reflect the progress of repairs and also delete spam or inappropriate reports and comments.
 
 This allows administrators to keep maintenance information organized and provide students with updates on reported issues.
 
 The Admin Page is restricted to users with administrator privileges.
 
-![Admin Page](ADMIN_m3.png)
+![Admin Page](admin_m3.png)
 
 ### Campus Map Page
 
@@ -135,7 +135,7 @@ The Change Password page allows students to easily change their password when ne
 
 Students must correctly type their current password in order to change to a new one.
 
-![Change Password Page](changepasssword_m3.png)
+![Change Password Page](changepassword_m3.png)
 
 ## Developer Guide
 

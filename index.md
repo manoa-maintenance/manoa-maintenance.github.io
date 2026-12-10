@@ -139,8 +139,6 @@ Students must correctly type their current password in order to change to a new 
 
 ## Developer Guide
 
-## Developer Guide
-
 This guide explains how to download, install, run, and modify the Manoa Maintenance application.
 
 ### Prerequisites

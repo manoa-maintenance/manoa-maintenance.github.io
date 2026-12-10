@@ -4,6 +4,8 @@ title: Manoa Maintenance
 subtitle: Report and track campus maintenance issues
 ---
 
+[![CI](https://github.com/manoa-maintenance/manoa-maintenance/actions/workflows/ci.yml/badge.svg)](https://github.com/manoa-maintenance/manoa-maintenance/actions/workflows/ci.yml)
+
 ## Overview
 
 Manoa Maintenance aims to help students at the University of Hawaiʻi at Mānoa stay informed about broken or damaged facilities around campus.

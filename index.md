@@ -135,7 +135,7 @@ The Change Password page allows students to easily change their password when ne
 
 Students must correctly type their current password in order to change to a new one.
 
-![Change Password Page](changepasssword_m3.png)
+![Change Password Page](changepassword_m3.png)
 
 ## Developer Guide
 

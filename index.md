@@ -18,9 +18,7 @@ Each student will have a personalized dashboard displaying their submitted and f
 
 Administrators will be able to review reports, remove spam submissions, and update maintenance statuses.
 
-### Team
-
-Our team members:
+### Our Team
 
 - [Bryant Baptista](https://bryantbaptista.github.io/)
 - [Abigail Butay](https://abbybutay.github.io/)

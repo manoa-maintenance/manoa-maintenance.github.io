@@ -115,7 +115,7 @@ This allows administrators to keep maintenance information organized and provide
 
 The Admin Page is restricted to users with administrator privileges.
 
-![Admin Page](ADMIN_m3.png)
+![Admin Page](admin_m3.png)
 
 ### Campus Map Page
 

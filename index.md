@@ -278,7 +278,7 @@ We are actively looking for UH community members to provide feedback for our web
 
 Our team members:
 
-- Bryant Baptista
-- Abigail Butay
-- Justin Camerlingo
-- Peter Nguyen
+- [Bryant Baptista](https://bryantbaptista.github.io/)
+- [Abigail Butay](https://abbybutay.github.io/)
+- [Justin Camerlingo](https://camerlingo.github.io/)
+- [Peter Nguyen](pkn47.github.io)

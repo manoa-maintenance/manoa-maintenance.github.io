@@ -18,6 +18,15 @@ Each student will have a personalized dashboard displaying their submitted and f
 
 Administrators will be able to review reports, remove spam submissions, and update maintenance statuses.
 
+### Team
+
+Our team members:
+
+- [Bryant Baptista](https://bryantbaptista.github.io/)
+- [Abigail Butay](https://abbybutay.github.io/)
+- [Justin Camerlingo](https://camerlingo.github.io/)
+- [Peter Nguyen](pkn47.github.io)
+
 ### Project Links
 
 - [GitHub Organization](https://github.com/manoa-maintenance)
@@ -260,25 +269,16 @@ npm run build
 ## Final Project Milestones
 ### Milestone 1
 
-Milestone 1 focused on project planning, initial setup, and creating mockups for the application.
+[Milestone 1](https://github.com/orgs/manoa-maintenance/projects/3) focused on project planning, initial setup, and creating mockups for the application.
 
 ### Milestone 2
 
-For Milestone 2, our team focused on developing the core functionality of Manoa Maintenance. This includes implementing maintenance report submission, displaying reported issues, managing report statuses, and connecting the application to a database.
+For [Milestone 2](https://github.com/orgs/manoa-maintenance/projects/5), our team focused on developing the core functionality of Manoa Maintenance. This includes implementing maintenance report submission, displaying reported issues, managing report statuses, and connecting the application to a database.
 
 ### Milestone 3
 
-For Milestone 3, our team focused on completing the remaining functionality and improving the overall quality of Manoa Maintenance. This included finishing maintenance report submission, developing administrative and campus map features, improving testing, fixing outstanding issues, and preparing the application for its final release.
+For [Milestone 3](https://github.com/orgs/manoa-maintenance/projects/8), our team focused on completing the remaining functionality and improving the overall quality of Manoa Maintenance. This included finishing maintenance report submission, developing administrative and campus map features, improving testing, fixing outstanding issues, and preparing the application for its final release.
 
 ## Community Feedback
 
 We are actively looking for UH community members to provide feedback for our website. 
-
-## Team
-
-Our team members:
-
-- [Bryant Baptista](https://bryantbaptista.github.io/)
-- [Abigail Butay](https://abbybutay.github.io/)
-- [Justin Camerlingo](https://camerlingo.github.io/)
-- [Peter Nguyen](pkn47.github.io)

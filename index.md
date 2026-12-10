@@ -4,8 +4,6 @@ title: Manoa Maintenance
 subtitle: Report and track campus maintenance issues
 ---
 
-# Manoa Maintenance
-
 ## Overview
 
 Manoa Maintenance aims to help students at the University of Hawaiʻi at Mānoa stay informed about broken or damaged facilities around campus.

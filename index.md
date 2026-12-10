@@ -109,7 +109,7 @@ The page also includes a comment section where students can add and view comment
 
 The Admin Page allows authorized administrators to manage maintenance reports submitted by students.
 
-Administrators can update report statuses to reflect the progress of repairs and also delete spam or inappropriate reports.
+Administrators can update report statuses to reflect the progress of repairs and also delete spam or inappropriate reports and comments.
 
 This allows administrators to keep maintenance information organized and provide students with updates on reported issues.
 

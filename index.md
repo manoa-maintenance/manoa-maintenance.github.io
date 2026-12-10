@@ -42,23 +42,19 @@ The application is now deployed to Vercel. Visit the Manoa Maintenance applicati
 
 ## User Guide
 
-The following pages demonstrate the planned functionality of Manoa Maintenance.
+The following pages demonstrate the functionality of Manoa Maintenance.
 
 ### Landing Page
 
 Introduces Manoa Maintenance, explains how students can report maintenance problems, and provides options to sign in or register.
 
-**Landing Page**
-
-![Landing Page](landingupdated.png)
+![Landing Page](landing_m3.png)
 
 ### Sign In and Sign Up
 
 Students can register for an account or sign in to access the application's features.
 
-Once logged in, students will be directed to their personalized dashboard.
-
-**Sign In and Sign Up**
+Once logged in, students will be able to access their personalized dashboard and submit reports.
 
 ![Sign In Page](signinupdated.png)
 ![Sign Up Page](signupupdated.png)
@@ -67,98 +63,216 @@ Once logged in, students will be directed to their personalized dashboard.
 
 The User Dashboard displays maintenance reports submitted or favorited by the logged-in student.
 
-Students can view the status of each report and how long the issue has been active.
+Students can view the status of each report (Pending, In-Progress, or Resolved) and the date of submission.
 
 The dashboard allows students to conveniently track issues they are interested in.
 
-**User Dashboard Mockup**
-
-![Dashboard Page](dashboardupdated.png)
+![Dashboard Page](dashboard_m3.png)
 
 ### Browse Page
 
-The Browse Page displays existing maintenance reports submitted by other students.
+The Browse Page displays existing maintenance reports submitted by students.
 
-Users can filter reports by location and maintenance status to find relevant issues.
+Users can filter reports by location and maintenance status to find issues most relevant to them.
 
-This helps students determine whether a problem has already been reported instead of creating a duplicate report.
+Each report's location is linked to the Campus Map Page, allowing students to see exactly where the reported issue is located.
 
-**Browse Page Mockup**
+This feature helps students determine whether a maintenance issue has already been reported, reducing duplicate reports and making it easier to stay informed about campus facility conditions.
 
-![BROWSE Page](browseupdated.png)
+![BROWSE Page](browse_m3.png)
 
 ### Submit a Report Page
 
 The Submit a Report Page allows logged-in students to report broken or damaged campus facilities.
 
-Each report can include:
+Students provide a title, building name, location details, description, and select an issue category. Attaching a photo is optional.
 
-- Location of the issue
-- Description of the problem
-- Possible alternative solutions
-- Photo of the issue
+The building field includes a searchable dropdown menu of UH Manoa buildings, making it easier to select the correct location without worrying about typos.
 
 After submission, the report will appear on the Browse Page and the user's dashboard.
 
-**Submit a Report Mockup**
-
-![Submit Page](submitreportupdated.png)
+![Submit Page](submit_m3.png)
 
 ### Report Details Page
 
-The Report Details Page displays information about a specific maintenance issue.
+The Report Details Page displays detailed information about a specific maintenance issue reported on campus.
 
-Information includes the location, description, photo, date submitted, and current status.
+Students can view the report's location, description, attached photo (if provided), submission date, and current status.
 
-Students can favorite reports they want to follow and mark issues as fixed when a problem has been resolved.
+A separate section displays other maintenance reports within the same building, allowing students to identify related issues nearby.
 
-**Report Details Mockup**
+The page also includes a comment section where students can add and view comments related to the report. All comments are anonymous.
 
-![Report Details Page](viewreportupdated.png)
+![Report Details Page](report_m3.png)
 
 ### Admin Page
 
-The Admin Page allows administrators to manage maintenance reports.
+The Admin Page allows authorized administrators to manage maintenance reports submitted by students.
 
-Administrators can review submissions, remove spam or inappropriate reports, and update maintenance statuses.
+Administrators can update report statuses to reflect the progress of repairs and also delete spam or inappropriate reports.
 
-This helps keep the application organized and its information useful to students.
+This allows administrators to keep maintenance information organized and provide students with updates on reported issues.
 
-**Admin Page Mockup**
+The Admin Page is restricted to users with administrator privileges.
 
-![Admin Page Mockup](ADMIN.png)
+![Admin Page](ADMIN_m3.png)
+
+### Campus Map Page
+
+The Campus Map Page allows students to visualize the locations of reported maintenance issues across campus.
+
+Each map marker represents a location with one or more maintenance reports.
+
+Clicking on a marker displays all reports associated with that building. Each report includes a clickable link that directs students to its respective Report Details Page.
+
+This feature helps students easily identify maintenance issues in different areas of campus.
+
+![Campus Map Page](map_m3.png)
+
+### Change Password Page
+
+The Change Password page allows students to easily change their password when needed.
+
+Students must correctly type their current password in order to change to a new one.
+
+![Change Password Page](changepasssword_m3.png)
 
 ## Developer Guide
 
-Development instructions will be added as the application is implemented.
+## Developer Guide
 
-### Final Project: Milestone 1
+This guide explains how to download, install, run, and modify the Manoa Maintenance application.
 
-Milestone 1 focuses on project planning, initial setup, and creating mockups for the application.
+### Prerequisites
 
-### Final Project: Milestone 2
+Before installing Manoa Maintenance, make sure you have the following software installed:
 
-For Milestone 2, our team will focus on developing the core functionality of Manoa Maintenance. This includes implementing maintenance report submission, displaying reported issues, managing report statuses, and connecting the application to a database.
+- [Git](https://git-scm.com/)
+- [Node.js](https://nodejs.org/) and npm
+- [PostgreSQL](https://www.postgresql.org/download/)
+- [Visual Studio Code](https://code.visualstudio.com/) (recommended)
 
-### Final Project: Milestone 3
+### Download the Application
 
-For Milestone 3, our team will focus on completing the remaining functionality and improving the overall quality of Manoa Maintenance. This includes finishing maintenance report submission, developing administrative features, improving testing, fixing outstanding issues, and preparing the application for its final release.
+Clone the Manoa Maintenance application repository:
 
-## Example Enhancements
+```bash
+git clone https://github.com/manoa-maintenance/manoa-maintenance.git
+```
 
-After implementing the main functionality, we may add the following features:
+Navigate into the project directory:
 
-### Interactive Campus Map
+```bash
+cd manoa-maintenance
+```
 
-Display maintenance reports on an interactive map of UH Mānoa so students can identify affected facilities by location.
+### Install Dependencies
 
-### Report Comments
+Install the required packages:
 
-Allow students to comment on reports and share additional information about maintenance issues.
+```bash
+npm install
+```
 
-### Email or Text Notifications
+### Configure the Database
 
-Notify users when a report they have favorited is marked as fixed.
+Create a PostgreSQL database named `manoa-maintenance`.
+
+Create a `.env` file in the root directory of the application and add:
+
+```dotenv
+DATABASE_URL="postgresql://USERNAME:PASSWORD@localhost:5432/manoa-maintenance?schema=public"
+NEXTAUTH_SECRET="YOUR_GENERATED_SECRET"
+```
+
+Replace `USERNAME` and `PASSWORD` with your PostgreSQL credentials. Replace `YOUR_GENERATED_SECRET` with a securely generated secret.
+
+Do not commit the `.env` file to GitHub.
+
+Apply the database migrations:
+
+```bash
+npx prisma migrate dev
+```
+
+Generate the Prisma Client:
+
+```bash
+npx prisma generate
+```
+
+Optionally, populate the database with development data:
+
+```bash
+npm run seed
+```
+
+### Run the Application
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### Modify the Application
+
+The project uses Next.js, React, TypeScript, PostgreSQL, and Prisma.
+
+Important directories include:
+
+- `src/app/` — Application pages and routes.
+- `src/components/` — Reusable React components.
+- `src/lib/` — Database connections, authentication, and application logic.
+- `prisma/` — Database schema and migrations.
+- `public/` — Static images and other assets.
+
+Developers can modify the appropriate files in Visual Studio Code. Next.js automatically updates the development application when source files change.
+
+If you modify the Prisma database schema, create and apply a new migration:
+
+```bash
+npx prisma migrate dev --name describe-change
+```
+
+### Test the Application
+
+Check the code using ESLint:
+
+```bash
+npm run lint
+```
+
+Run Playwright tests:
+
+```bash
+npx playwright test
+```
+
+Verify that the application builds successfully:
+
+```bash
+npm run build
+```
+
+## Final Project Milestones
+### Milestone 1
+
+Milestone 1 focused on project planning, initial setup, and creating mockups for the application.
+
+### Milestone 2
+
+For Milestone 2, our team focused on developing the core functionality of Manoa Maintenance. This includes implementing maintenance report submission, displaying reported issues, managing report statuses, and connecting the application to a database.
+
+### Milestone 3
+
+For Milestone 3, our team focused on completing the remaining functionality and improving the overall quality of Manoa Maintenance. This included finishing maintenance report submission, developing administrative and campus map features, improving testing, fixing outstanding issues, and preparing the application for its final release.
+
+## Community Feedback
+
+We are actively looking for UH community members to provide feedback for our website. 
 
 ## Team
 

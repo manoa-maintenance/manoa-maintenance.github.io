@@ -28,14 +28,14 @@ Administrators will be able to review reports, remove spam submissions, and upda
 ### Project Links
 
 - [GitHub Organization](https://github.com/manoa-maintenance)
+- [Team Contract](https://docs.google.com/document/d/1f4wfhXAxkfQnbE1ag5_OznjIxdNxA-wbZJp1pjkTvIo/edit?usp=sharing)
 - [M1 Project Board](https://github.com/orgs/manoa-maintenance/projects/3)
 - [M2 Project Board](https://github.com/orgs/manoa-maintenance/projects/5)
 - [M3 Project Board](https://github.com/orgs/manoa-maintenance/projects/8)
-- [Team Contract](https://docs.google.com/document/d/1f4wfhXAxkfQnbE1ag5_OznjIxdNxA-wbZJp1pjkTvIo/edit?usp=sharing)
 
 ### Deployment
 
-The application is now deployed to Vercel. Visit the Manoa Maintenance application [here](https://manoa-maintenance-nine.vercel.app/).
+The application is now deployed to Vercel. Visit the Manoa Maintenance application [here](https://manoa-maintenance.vercel.app).
 
 ### Technologies
 
@@ -279,4 +279,4 @@ For [Milestone 3](https://github.com/orgs/manoa-maintenance/projects/8), our tea
 
 ## Community Feedback
 
-We are actively looking for UH community members to provide feedback for our website. 
+We are actively looking for UH community members to provide feedback for our website. If you would like to leave some feedback, feel free to fill out this form on our website [here](https://manoa-maintenance.vercel.app/feedback).

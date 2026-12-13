@@ -45,6 +45,7 @@ Manoa Maintenance was developed using the following technologies:
 - GitHub Actions
 - Next.js
 - React
+- React Leaflet
 - TypeScript
 - Bootstrap 5
 - PostgreSQL

@@ -11,7 +11,7 @@ subtitle: Report and track campus maintenance issues
 - [Overview](#overview)
 - [User Guide](#user-guide)
 - [Developer Guide](#developer-guide)
-- [Final Project Milestones](#final-project-milestones)
+- [Development History](#development-history)
 - [Community Feedback](#community-feedback)
 - [Contact Us](#contact-us)
 
@@ -162,8 +162,6 @@ The Change Password page allows students to easily change their password when ne
 Students must correctly type their current password in order to change to a new one.
 
 <img src="finalchangepass_m3.png" alt="Change Password Page" width="100%">
-
-## Developer Guide
 
 ## Developer Guide
 

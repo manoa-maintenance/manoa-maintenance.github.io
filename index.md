@@ -4,7 +4,7 @@ title: Manoa Maintenance
 subtitle: Report and track campus maintenance issues
 ---
 
-[![Manoa Maintenance CI](https://github.com/manoa-maintenance/manoa-maintenance/actions/workflows/ci.yml/badge.svg)](https://github.com/manoa-maintenance/manoa-maintenance/actions/workflows/ci.yml)
+[![Manoa Maintenance CI](https://img.shields.io/github/actions/workflow/status/manoa-maintenance/manoa-maintenance/ci.yml?branch=main&label=Manoa%20Maintenance%20CI)](https://github.com/manoa-maintenance/manoa-maintenance/actions/workflows/ci.yml)
 
 ## Overview
 

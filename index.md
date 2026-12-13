@@ -4,7 +4,7 @@ title: Manoa Maintenance
 subtitle: Report and track campus maintenance issues
 ---
 
-[![CI](https://github.com/manoa-maintenance/manoa-maintenance/actions/workflows/ci.yml/badge.svg)](https://github.com/manoa-maintenance/manoa-maintenance/actions/workflows/ci.yml)
+[![Manoa Maintenance CI](https://github.com/manoa-maintenance/manoa-maintenance/actions/workflows/ci.yml/badge.svg)](https://github.com/manoa-maintenance/manoa-maintenance/actions/workflows/ci.yml)
 
 ## Overview
 
@@ -23,7 +23,7 @@ Administrators will be able to review reports, remove spam submissions, and upda
 - [Bryant Baptista](https://bryantbaptista.github.io/)
 - [Abigail Butay](https://abbybutay.github.io/)
 - [Justin Camerlingo](https://camerlingo.github.io/)
-- [Peter Nguyen](pkn47.github.io)
+- [Peter Nguyen](https://pkn47.github.io/)
 
 ### Project Links
 
@@ -39,12 +39,20 @@ The application is now deployed to Vercel. Visit the Manoa Maintenance applicati
 
 ### Technologies
 
-- Github
+Manoa Maintenance was developed using the following technologies:
+
+- GitHub
+- GitHub Actions
 - Next.js
 - React
+- React Leaflet
 - TypeScript
 - Bootstrap 5
 - PostgreSQL
+- Prisma
+- Auth.js
+- Playwright
+- ESLint
 - Vercel
 
 ## User Guide
@@ -55,7 +63,7 @@ The following pages demonstrate the functionality of Manoa Maintenance.
 
 Introduces Manoa Maintenance, explains how students can report maintenance problems, and provides options to sign in or register.
 
-![Landing Page](landing_m3.png)
+<img src="landing_m3.png" alt="Landing Page" width="100%">
 
 ### Sign In and Sign Up
 
@@ -63,8 +71,8 @@ Students can register for an account or sign in to access the application's feat
 
 Once logged in, students will be able to access their personalized dashboard and submit reports.
 
-![Sign In Page](signinupdated.png)
-![Sign Up Page](signupupdated.png)
+<img src="signinupdated.png" alt="Sign In Page" width="100%">
+<img src="signupupdated.png" alt="Sign Up Page" width="100%">
 
 ### User Dashboard Page
 
@@ -74,7 +82,7 @@ Students can view the status of each report (Pending, In-Progress, or Resolved) 
 
 The dashboard allows students to conveniently track issues they are interested in.
 
-![Dashboard Page](dashboard_m3.png)
+<img src="finaldashboard_m3.png" alt="Dashboard Page" width="100%">
 
 ### Browse Page
 
@@ -86,7 +94,7 @@ Each report's location is linked to the Campus Map Page, allowing students to se
 
 This feature helps students determine whether a maintenance issue has already been reported, reducing duplicate reports and making it easier to stay informed about campus facility conditions.
 
-![BROWSE Page](browse_m3.png)
+<img src="finalbrowse_m3.png" alt="Browse Page" width="100%">
 
 ### Submit a Report Page
 
@@ -98,7 +106,7 @@ The building field includes a searchable dropdown menu of UH Manoa buildings, ma
 
 After submission, the report will appear on the Browse Page and the user's dashboard.
 
-![Submit Page](submit_m3.png)
+<img src="finalsubmit_m3.png" alt="Submit Page" width="100%">
 
 ### Report Details Page
 
@@ -110,19 +118,21 @@ A separate section displays other maintenance reports within the same building, 
 
 The page also includes a comment section where students can add and view comments related to the report. All comments are anonymous.
 
-![Report Details Page](report_m3.png)
+<img src="finalview_m3.png" alt="Report Details Page" width="100%">
+<img src="finalcomment_m3.png" alt="Comment Section" width="100%">
 
-### Admin Page
+### Admin Pages
 
-The Admin Page allows authorized administrators to manage maintenance reports submitted by students.
+Admin accounts have access to additional features on the Browse Page that regular User accounts do not.
 
 Administrators can update report statuses to reflect the progress of repairs and also delete spam or inappropriate reports and comments.
 
 This allows administrators to keep maintenance information organized and provide students with updates on reported issues.
 
-The Admin Page is restricted to users with administrator privileges.
+Admin accounts will also have access to the User Management Page, which shows a list of all Users, Admins, and their associated email upon signup.
 
-![Admin Page](admin_m3.png)
+<img src="admin_m3.png" alt="Admin Page" width="100%">
+<img src="finaladmin_m3.png" alt="Admin Page 2" width="100%">
 
 ### Campus Map Page
 
@@ -134,7 +144,7 @@ Clicking on a marker displays all reports associated with that building. Each re
 
 This feature helps students easily identify maintenance issues in different areas of campus.
 
-![Campus Map Page](map_m3.png)
+<img src="finalmap_m3.png" alt="Campus Map Page" width="100%">
 
 ### Change Password Page
 
@@ -142,7 +152,7 @@ The Change Password page allows students to easily change their password when ne
 
 Students must correctly type their current password in order to change to a new one.
 
-![Change Password Page](changepassword_m3.png)
+<img src="finalchangepass_m3.png" alt="Change Password Page" width="100%">
 
 ## Developer Guide
 
@@ -262,7 +272,7 @@ Verify that the application builds successfully:
 npm run build
 ```
 
-## Final Project Milestones
+## Development History
 ### Milestone 1
 
 [Milestone 1](https://github.com/orgs/manoa-maintenance/projects/3) focused on project planning, initial setup, and creating mockups for the application.
@@ -273,8 +283,27 @@ For [Milestone 2](https://github.com/orgs/manoa-maintenance/projects/5), our tea
 
 ### Milestone 3
 
-For [Milestone 3](https://github.com/orgs/manoa-maintenance/projects/8), our team focused on completing the remaining functionality and improving the overall quality of Manoa Maintenance. This included finishing maintenance report submission, developing administrative and campus map features, improving testing, fixing outstanding issues, and preparing the application for its final release.
+For [Milestone 3](https://github.com/orgs/manoa-maintenance/projects/8), our team focused on completing the remaining functionality and improving the overall quality of Manoa Maintenance. This included finishing maintenance report submission, developing administrative and campus map features, implementing a feedback page, improving testing, fixing outstanding issues, and preparing the application for its final release.
 
 ## Community Feedback
 
-We are actively looking for UH community members to provide feedback for our website. If you would like to leave some feedback, feel free to fill out this form on our website [here](https://manoa-maintenance.vercel.app/feedback).
+Manoa Maintenance was shown to several students outside of ICS 314 to gather feedback on usefulness, functionality and future improvements.
+
+Overall, users shared that Manoa Maintenance is useful for both students and faculty. One user stated that they were on their way to a bathroom but learned it was closed through Manoa Maintenance. Another user stated that Manoa Maintenance saves time for students and allows school faculty to take action faster than before.
+
+Users also suggested several features for future development:
+
+- Live Bathroom Status: Display a live ticker at the top of the website showing which campus bathrooms are open or closed.
+- Report Notifications: Allow users to receive text notifications when reports they have favorited are marked as fixed.
+- Nearby Alternatives: Show nearby functioning facilities when users view a report about a broken or unavailable facility.
+
+## Contact Us
+
+Feedback for Manoa Maintenance can be given through this [form](https://manoa-maintenance.vercel.app/feedback).
+
+Additionally, feel free to reach out to any member of our team below:
+
+- [Bryant Baptista](https://bryantbaptista.github.io/) (bryantb4@hawaii.edu)
+- [Abigail Butay](https://abbybutay.github.io/) (abutay4@hawaii.edu)
+- [Justin Camerlingo](https://camerlingo.github.io/) (camerlin@hawaii.edu)
+- [Peter Nguyen](https://pkn47.github.io/) (pk49@hawaii.edu)

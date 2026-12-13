@@ -41,19 +41,18 @@ The application is now deployed to Vercel. Visit the Manoa Maintenance applicati
 
 Manoa Maintenance was developed using the following technologies:
 
-- GitHub — Source code management, issue tracking, and team collaboration.
-- GitHub Actions — Continuous integration for automated ESLint checks, builds, and Playwright tests.
-- Next.js — Full-stack web application framework.
-- React — User interface development.
-- TypeScript — Type-safe application development.
-- Bootstrap 5 — Responsive styling and interface components.
-- PostgreSQL — Database for storing users, maintenance reports, and comments.
-- Prisma — Database schema management, migrations, and queries.
-- Auth.js — User authentication and role-based access control.
-- Playwright — Automated acceptance testing.
-- ESLint — Code quality and linting.
-- Vercel — Application deployment and hosting.
-- GitHub Pages — Project documentation and user/developer guides.
+- GitHub
+- GitHub Actions
+- Next.js
+- React
+- TypeScript
+- Bootstrap 5
+- PostgreSQL
+- Prisma
+- Auth.js
+- Playwright
+- ESLint
+- Vercel
 
 ## User Guide
 

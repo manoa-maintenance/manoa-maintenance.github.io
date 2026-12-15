@@ -155,6 +155,16 @@ This feature helps students easily identify maintenance issues in different area
 
 <img src="finalmap_m3.png" alt="Campus Map Page" width="100%">
 
+### Feedback Page
+
+The Feedback Page allows students to give their thoughts on the functionality of Manoa Maintenance directly to us.
+
+Students may choose to provide their name and email, or remain anonymous. After pressing Submit, their form will be sent to a teammember's email inbox for review.
+
+This also allows us to quickly address technical issues with Manoa Maintenance should students discover any.
+
+<img src="finalfeedback_m3.png" alt="Campus Map Page" width="100%">
+
 ### Change Password Page
 
 The Change Password page allows students to easily change their password when needed.

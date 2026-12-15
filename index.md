@@ -159,7 +159,7 @@ This feature helps students easily identify maintenance issues in different area
 
 The Feedback Page allows students to give their thoughts on the functionality of Manoa Maintenance directly to us.
 
-Students may choose to provide their name and email, or remain anonymous. After pressing Submit, their form will be sent to a teammember's email inbox for review.
+Students may choose to provide their name and email, or remain anonymous. After pressing Submit, their form will be sent to a team member's email inbox for review.
 
 This also allows us to quickly address technical issues with Manoa Maintenance should students discover any.
 
